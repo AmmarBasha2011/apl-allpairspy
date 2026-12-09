@@ -1,20 +1,20 @@
 {
-  "name": "allpairspy",
-  "package": "allpairspy",
-  "version": "1.0.0",
-  "title": "مكتبة allpairspy — مكتبة allpairspy للغة APL للغة APL",
-  "description": "مكتبة allpairspy للغة APL. كلمات عربية للغة APL تلف حزمة allpairspy.",
-  "entry": "allpairspy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "allpairspy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "allpairspy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-allpairspy"
+ "name": "allpairspy",
+ "package": "allpairspy",
+ "version": "1.0.0",
+ "title": "مكتبة allpairspy للغة APL",
+ "description": "مكتبة allpairspy للغة APL. كلمات عربية للغة APL تلف حزمة allpairspy.",
+ "entry": "allpairspy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "allpairspy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "allpairspy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-allpairspy"
 }
