@@ -3,7 +3,7 @@
  "package": "allpairspy",
  "version": "1.0.0",
  "title": "مكتبة allpairspy للغة APL",
- "description": "مكتبة allpairspy للغة APL. كلمات عربية للغة APL تلف حزمة allpairspy.",
+ "description": "توليد توليفات اختبار زوجية بأسماء عربية: بناء التوليفات من القيم واستخراجها.",
  "entry": "allpairspy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
